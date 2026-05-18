@@ -1,0 +1,2 @@
+CREATE DATABASE finance_db;
+CREATE DATABASE malanka;

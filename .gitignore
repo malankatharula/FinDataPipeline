@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+airflow/logs/
+airflow/plugins/
+*.egg-info/
+.venv/
+venv/
